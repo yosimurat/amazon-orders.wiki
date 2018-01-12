@@ -20,7 +20,7 @@ $ brew install imagemagick
 ```
 
 ## 実行方法
-Mac端末で実行 Chromeが自動起動して、画面キャプチャが自動で取られます。
+Mac端末で実行 Chromeが自動起動して、画面キャプチャが自動で撮られます。
 
 ```
 $ mkdir screenshots
