@@ -4,6 +4,7 @@ https://github.com/katoy/amazon-orders
 
 
 ## 準備作業
+他、最低限のruby実行・開発環境が必要 
 
 selenium-webdriverをインストール（Macの場合)
 https://qiita.com/kochizufan/items/905165b92c7e70986f60
